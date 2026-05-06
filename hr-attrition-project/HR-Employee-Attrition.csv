@@ -1,0 +1,9 @@
+Age,MonthlyIncome,YearsAtCompany,DistanceFromHome,Attrition
+25,3000,2,5,No
+30,4000,5,10,No
+45,8000,10,3,Yes
+35,5000,7,8,No
+50,9000,15,2,Yes
+28,3500,3,6,No
+40,7000,12,4,Yes
+32,4500,6,7,No
